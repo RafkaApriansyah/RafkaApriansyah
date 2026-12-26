@@ -1,12 +1,101 @@
-# 💫 About Me:
-I'm a software development student interested in<br>web development and building useful projects.<br><br>Currently learning HTML, CSS, JavaScript, Java, Phyton<br>PHP, and MySQL.<br><br>Always exploring new things and improving<br>my skills through hands-on projects.
+<div align="center">
 
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGFxd25seHM3M2R3MzNoeHRtNTQ5NGZnZ3BhazJweXgyenV2a3J3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IKFVtPf8jP6KJH16dB/giphy.gif" width="300">
-</p>
+<!-- HERO BANNER -->
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+<img src="asset/GifBanner.gif" width="67%" alt="Rafka Banner" />
 
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- PROFILE PICTURE (AUTO SYNC) -->
+
+<img src="https://github.com/rafkaapriansyah.png?size=260" width="130" alt="Rafka Apriansyah" />
+
+# Rafka Apriansyah
+
+### Software Development Student
+
+*Writing code, breaking things, fixing them.*
+
+</div>
+
+---
+
+## Introduction
+
+Hey, I'm Rafka a Software Development student building applications, exploring new technologies, and learning how things work behind the code.
+
+- Focused on Software Engineering and Web Development
+- Exploring frontend, backend, and database design
+- Practicing problem solving, CRUD operations, and debugging
+
+> Currently debugging my code. The code might be debugging me too.
+
+---
+
+## Technologies & Tools
+
+**Programming Languages**
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br />
+      <sub>JavaScript</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" /><br />
+      <sub>PHP</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /><br />
+      <sub>Java</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" /><br />
+      <sub>Python</sub>
+    </td>
+  </tr>
+</table>
+
+**Web & Database**
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" /><br />
+      <sub>HTML</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" /><br />
+      <sub>CSS</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" /><br />
+      <sub>MySQL / MariaDB</sub>
+    </td>
+  </tr>
+</table>
+
+**Tools & 3D**
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br />
+      <sub>Git</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br />
+      <sub>GitHub</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /><br />
+      <sub>VS Code</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" alt="Blender" /><br />
+      <sub>Blender</sub>
+    </td>
+  </tr>
+</table>
+

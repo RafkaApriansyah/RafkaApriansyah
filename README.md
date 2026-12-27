@@ -1,12 +1,8 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-
 <img src="asset/GifBanner.gif" width="67%" alt="Rafka Banner" />
 
 <br/>
-
-<!-- PROFILE PICTURE (AUTO SYNC) -->
 
 <img src="https://github.com/rafkaapriansyah.png?size=260" width="130" alt="Rafka Apriansyah" />
 
